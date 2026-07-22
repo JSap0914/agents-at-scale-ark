@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.1.68-rc](https://github.com/mckinsey/agents-at-scale-ark/compare/v0.1.67...v0.1.68-rc) (2026-07-22)
+
+
+### Features
+
+* **apiserver:** support Postgres TLS verification and custom CA bundle ([#2627](https://github.com/mckinsey/agents-at-scale-ark/issues/2627)) ([6ad2d51](https://github.com/mckinsey/agents-at-scale-ark/commit/6ad2d51cafd83df0826a2543ac59484eb3815013))
+
+
+### Bug Fixes
+
+* **apiserver:** collapse O(watchers) PostgreSQL watch relists to one per kind ([#2721](https://github.com/mckinsey/agents-at-scale-ark/issues/2721)) ([2c68a31](https://github.com/mckinsey/agents-at-scale-ark/commit/2c68a317585c30d09cbf230a15b4dcf8c78d047b))
+* bump sharp and grpc-go for newly-disclosed CVEs ([#2950](https://github.com/mckinsey/agents-at-scale-ark/issues/2950)) ([6f59e93](https://github.com/mckinsey/agents-at-scale-ark/commit/6f59e93904acab0d82c654753bea7259366a3996))
+* enforce DeleteOptions.Preconditions in aggregated apiserver registry ([#2907](https://github.com/mckinsey/agents-at-scale-ark/issues/2907)) ([538e94e](https://github.com/mckinsey/agents-at-scale-ark/commit/538e94e2c29b27c1b74069ac3a3b541ef3e6e88f))
+* **executor:** surface silent memory fallback when conversationId is set ([#2899](https://github.com/mckinsey/agents-at-scale-ark/issues/2899)) ([8fc9e26](https://github.com/mckinsey/agents-at-scale-ark/commit/8fc9e26cd44052d68f9e8084b4c4c0ac433cbb86))
+* patch protobufjs and axios CVEs (JFrog Xray findings) ([#2931](https://github.com/mckinsey/agents-at-scale-ark/issues/2931)) ([805eba1](https://github.com/mckinsey/agents-at-scale-ark/commit/805eba18f828f80e379433476287560b378abc25))
+* query async execution ([#2916](https://github.com/mckinsey/agents-at-scale-ark/issues/2916)) ([05ea6aa](https://github.com/mckinsey/agents-at-scale-ark/commit/05ea6aa607bbbd226cc5c3c10670e2de5669809a))
+
 ## [0.1.67-rc](https://github.com/mckinsey/agents-at-scale-ark/compare/v0.1.66...v0.1.67-rc) (2026-07-17)
 
 
